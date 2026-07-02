@@ -1,0 +1,32 @@
+{
+  "log": { "loglevel": "warning" },
+  "inbounds": [
+    {
+      "tag": "vless-reality",
+      "port": 443,
+      "protocol": "vless",
+      "settings": {
+        "clients": [{"id": "${UUID}", "flow": "xtls-rprx-vision", "email": "team-shared"}],
+        "decryption": "none"
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "show": false,
+          "dest": "www.microsoft.com:443",
+          "xver": 0,
+          "serverNames": ["${REALITY_SNI}", "www.bing.com"],
+          "privateKey": "${REALITY_SK}",
+          "shortIds": ["${REALITY_SID}", "c274f147"]
+        }
+      },
+      "sniffing": { "enabled": true, "destOverride": ["http", "tls"] }
+    }
+  ],
+  "outbounds": [],
+  "routing": {
+    "domainStrategy": "IPOnDemand",
+    "rules": []
+  }
+}

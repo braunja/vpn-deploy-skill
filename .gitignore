@@ -1,0 +1,8 @@
+# Sensitive info
+env.sh
+.cache/
+outputs/
+*.png
+*.html
+*.txt
+*.csv
