@@ -1,0 +1,4 @@
+interface:
+  display_name: "VPN Deploy"
+  short_description: "Deploy Xray + IPRoyal residential proxy VPN on VPS for Claude"
+  default_prompt: "I need to set up a VPN with my VPS and residential proxy credentials"
